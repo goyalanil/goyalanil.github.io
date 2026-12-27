@@ -46,7 +46,7 @@ section{padding:64px var(--gap)}
 .narrow h2{margin-bottom:14px}.narrow .rows{max-width:760px}
 .talk{background:#dfe9ed;display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;justify-content:space-between;padding-block:44px}.talk h2{max-width:24em;font-size:22px}
 footer{padding:28px var(--gap);font-size:15px;color:var(--soft);border-top:1px solid var(--line)}
-.awards{padding-bottom:0}.awards ul{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.awards{padding-bottom:0}.awards ul{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 .awards li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;gap:16px;align-items:center}.awards li svg{width:46px;height:46px;flex:none}.awards h3{font-size:18px}.awards p{color:var(--soft);font-size:16px}
 .sub{margin-top:44px}.sub+.rows{margin-top:10px}
 @media(max-width:1100px){.top .icons{display:none}}
