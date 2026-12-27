@@ -1,4 +1,3 @@
-My professional webpage.
+# goyalanil.github.io
 
-### Credits
-This website is forked from https://github.com/academicpages/academicpages.github.io, released under the MIT License (see LICENSE.md).
+Personal website of Dr. Anil Goyal, in plain HTML and CSS.
