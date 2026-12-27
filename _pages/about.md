@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Anil Goyal is an accomplished data scientist and researcher with a strong track record of leadership and innovation. He is currently working as **Principal Data Scientist** at [Mastercard](https://www.mastercard.com/global/en/business/overview/ai-garage.html) (AI Garage), Gurgaon, India.
+Anil Goyal is an accomplished data scientist and researcher with a strong track record of leadership and innovation. He is currently working as **Principal AI Engineer** at [Mastercard](https://www.mastercard.com/in/en.html) (Security Solutions Organization), Gurgaon, India.
 
 In his previous roles as **Senior Research Scientist** at [Amazon](https://www.amazon.science/) (Delhi) and **Principal Data Scientist** at [Housing.com](https://housing.com/) (Gurgaon), he lead and shaped the data science team’s direction to align with business objectives. His collaboration with cross-functional teams has led to the successful implementation of ML solutions for various problems including insight generation using Generative AI, 3D virtual tour generation, fraud detection, recommendation engines, and price prediction. Anil has spearheaded R&D initiatives, publishing research papers at top international conferences. Notably, at Housing.com, he managed a team of 10 data scientists, analysts, and QA engineers.
 
