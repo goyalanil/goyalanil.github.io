@@ -10,9 +10,9 @@
 
 ## Projects
 - [Writing decision rules people can understand](https://goyalanil.github.io/work/symbha/): SYMBHA is a system of AI agents that finds, writes and tests payment fraud rules people can read. On real payment data, it cut the false-alarm rate by more than half.
-- [Handling customer complaints faster](https://goyalanil.github.io/work/re-grievanceassist/): At Housing.com, RE-GrievanceAssist sorts customer complaints automatically. It cut manual effort by 40%.
-- [Recommending the right home](https://goyalanil.github.io/work/re-recsys/): At Housing.com, RE-RecSys suggests properties to new visitors as well as people who have been searching for a while.
+- [Handling customer complaints faster](https://goyalanil.github.io/work/re-grievanceassist/): RE-GrievanceAssist reads and sorts customer complaints at Housing.com. It handles about 40% of them each day without an agent.
+- [Recommending the right home](https://goyalanil.github.io/work/re-recsys/): RE-RecSys suggests homes to every Housing.com visitor, from someone on their first visit to someone who has been searching for weeks.
 - [Spotting fraud in rent payments](https://goyalanil.github.io/work/re-rentfraud/): RE-RentFraud detects fraudulent rent payments on a real-estate platform.
-- [Reading tables in medical documents](https://goyalanil.github.io/work/medical-table-extraction/): At BUDDI AI, I worked on a system that finds tables in health documents and pulls out the data. It has a granted US patent.
-- [Letting people tour a home online](https://goyalanil.github.io/work/digitour/): At Housing.com, my team built DIGITOUR, which turns 360° photos into 3D virtual tours. It was accurate for 90% of properties.
-- [Sorting property photos by room](https://goyalanil.github.io/work/re-tagger/): RE-Tagger labels property photos by room, using a model small enough for a very modest server.
+- [Reading tables in medical documents](https://goyalanil.github.io/work/medical-table-extraction/): DEXTER finds tables in medical documents and turns them into usable data. I worked on it at BUDDI AI, and it has a granted US patent.
+- [Letting people tour a home online](https://goyalanil.github.io/work/digitour/): DIGITOUR turns 360° photos into 3D virtual tours automatically. In tests on Housing.com properties, more than 94% of the tours were fully correct.
+- [Sorting property photos by room](https://goyalanil.github.io/work/re-tagger/): RE-Tagger labels property photos by room, so new listings on Housing.com don't have to wait for someone to do it by hand.
