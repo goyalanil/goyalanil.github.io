@@ -8,8 +8,8 @@
 - [Publications and patents](https://goyalanil.github.io/publications/)
 - [Research and teaching](https://goyalanil.github.io/research/)
 
-## Projects
-- [Writing decision rules people can understand](https://goyalanil.github.io/work/symbha/): SYMBHA is a system of AI agents that finds, writes and tests payment fraud rules people can read. On real payment data, it cut the false-alarm rate by more than half.
+## Selected projects
+- [Generating interpretable fraud rules with AI agents](https://goyalanil.github.io/work/symbha/): SYMBHA is a multi-agent system that generates, tests and refreshes payment fraud rules that experts can read and check. On real payment data, it cut the false-alarm rate by more than half.
 - [Handling customer complaints faster](https://goyalanil.github.io/work/re-grievanceassist/): RE-GrievanceAssist reads and sorts customer complaints at Housing.com. It handles about 40% of them each day without an agent.
 - [Recommending the right home](https://goyalanil.github.io/work/re-recsys/): RE-RecSys suggests homes to every Housing.com visitor, from someone on their first visit to someone who has been searching for weeks.
 - [Spotting fraud in rent payments](https://goyalanil.github.io/work/re-rentfraud/): RE-RentFraud checks rent payments on Housing.com twice, before and after the tenant pays, and sorts each one as safe, needing a check or likely fraud.

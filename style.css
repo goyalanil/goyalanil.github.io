@@ -62,3 +62,5 @@ body{font-size:16px}.hero{grid-template-columns:1fr;padding-block:32px 40px;gap:
 .card,.list .card{grid-template-columns:100px 1fr;gap:16px;padding:16px;align-items:start}.card h3{font-size:17px}.card p{font-size:15px}
 .job,.paper{grid-template-columns:1fr;padding:20px 0}.rows dt{flex-basis:100%;font-size:15px}.btns .btn{flex:1 1 auto;text-align:center}
 }
+.tags{list-style:none;margin:2px 0 4px;padding:0;display:flex;flex-wrap:wrap;gap:6px}.tags li{background:#e3ebef;color:#254e61;border-radius:14px;padding:3px 11px;font-size:14px;font-weight:600;line-height:1.5}
+.proj .tags li{background:#d5e1e7}
